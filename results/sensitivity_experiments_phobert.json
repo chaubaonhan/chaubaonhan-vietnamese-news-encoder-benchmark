@@ -74,5 +74,5 @@
       "macro_f1": 0.9442257124665069
     }
   },
-  "note": "PhoBERT-base, seed 42, single run per setting on an NVIDIA RTX PRO 6000 (Colab G4); see analysis/gpu_experiments.py"
+  "note": "PhoBERT-base, seed 42, single run per setting on an NVIDIA RTX PRO 6000 (Colab G4); see analysis/step4_gpu.py"
 }

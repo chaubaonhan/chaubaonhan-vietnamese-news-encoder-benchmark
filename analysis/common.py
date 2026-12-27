@@ -1,7 +1,7 @@
-"""Shared configuration of the analyses.
+"""Shared configuration for the PLOS ONE revision analyses (PONE-D-26-38656).
 
 Every constant below is taken from the manuscript or from the Hugging Face
-repositories of the released runs. Nothing here is estimated.
+repositories listed by step0_inspect.py. Nothing here is estimated.
 """
 from pathlib import Path
 

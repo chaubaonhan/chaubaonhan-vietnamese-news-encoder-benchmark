@@ -1,5 +1,5 @@
-"""Does the end of an article contain the opening of ANOTHER article?
-(needed to interpret the gain of head+tail truncation)
+"""STEP 5 - Does the end of an article contain the opening of ANOTHER article?
+(check before interpreting the head+tail gain of Reviewer #2, Concern 3)
 
 For a random sample of articles (default 200, seed 2026) the last TAIL_WORDS words
 are compared with the first LEAD_WORDS words (title + lead) of every other article

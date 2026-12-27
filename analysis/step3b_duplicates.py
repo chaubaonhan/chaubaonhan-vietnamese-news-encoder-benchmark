@@ -1,4 +1,4 @@
-"""Cross-partition duplicate audit. CPU, high-RAM.
+"""STEP 3b - Cross-partition duplicate audit (Reviewer #2, Concern 2). CPU, high-RAM.
 
 Exact duplicates : identical content hash (raw, and whitespace-normalised).
 Near duplicates  : MinHash-LSH on lower-cased word 5-gram shingles,

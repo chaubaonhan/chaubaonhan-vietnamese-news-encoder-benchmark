@@ -1,15 +1,15 @@
-"""Statistics that need no GPU.
+"""STEP 2 - Statistics that need no GPU (Reviewer #1 C4, C5, C8; Reviewer #2 C1).
 
-Reads revision_data/ (from collect_predictions.py) and writes revision_results/:
+Reads revision_data/ (from step1) and writes revision_results/:
   step2_report.txt            all checks and headline numbers
   per_seed_metrics.csv        recomputed metrics for every model-seed run
   tcc_per_seed.csv            seed-specific TCC = train_duration + predict_duration
-  Fig5.pdf / Fig5.tif         four-panel performance-cost figure
-  cafe_vs_phobert.csv         paired bootstrap + McNemar per seed and pooled
+  Fig5.pdf / Fig5.tif         four-panel performance-cost figure (R1 C4)
+  cafe_vs_phobert.csv         paired bootstrap + McNemar per seed and pooled (R1 C5)
   pairwise_bootstrap.csv      seed-averaged delta macro-F1 for all 36 pairs, Holm-adjusted
-  per_class_f1.csv / .tex     per-category F1, mean (SD) over seeds
-  per_source_year.csv         macro-F1/accuracy per publisher and per year,
-                              using revision_data/corpus_index.pkl from index_corpus.py
+  per_class_f1.csv / .tex     per-category F1, mean (SD) over seeds (R1 C8)
+  per_source_year.csv         macro-F1/accuracy per publisher and per year (R2 C1),
+                              using revision_data/corpus_index.pkl from step1b
 
 Optional input: manual_tcc.csv (columns model,seed,tcc_seconds) for runs whose
 released JSON has no train_duration/predict_duration.

@@ -1,4 +1,4 @@
-Random sample of 200 articles (seed 2026), analysis/teaser_check.py
+Random sample of 200 articles (seed 2026), analysis/step5_tail_teaser.py
 tail = last 60 words, lead = first 60 words of every other article, 8-word shingles, >= 3 shared, duplicates excluded
 tail contains the opening of another article: 50 (25.0%)
   ... and that article has the SAME category: 43 (86.0% of those)

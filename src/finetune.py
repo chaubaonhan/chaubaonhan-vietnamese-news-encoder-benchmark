@@ -4,12 +4,11 @@ Re-implementation of the fine-tuning protocol described in the paper (Methods):
 single fine-tuning run per (model, seed), maximum sequence length 256 model-specific
 tokens, AdamW with linear decay after a 6 % warm-up, three epochs, BF16, evaluation
 on the development split after every epoch and selection of the epoch with the
-highest development macro-F1. All values can be changed from the command line. The
-learning rate and batch size of every released run are in its trainer_state.json.
+highest development macro-F1. All values can be changed from the command line.
 
 Example
-    python scripts/finetune.py --model XLM-R --seed 42 --out runs/
-    python scripts/finetune.py --model XLM-R --seed 42 --truncation headtail --out runs/
+    python src/finetune.py --model PhoBERT --seed 42 --out runs/
+    python src/finetune.py --model XLM-R --seed 22 --truncation headtail --out runs/
 
 Inputs (private Hugging Face datasets of the authors, access on request):
     BaoNhan/Vietnamese_News_Cleaned_3_Sources_Split   (eight models)

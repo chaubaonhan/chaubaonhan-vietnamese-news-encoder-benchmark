@@ -1,8 +1,8 @@
-"""Fig 4: mean test-set metrics of the nine checkpoints, with the
-value printed above each bar.
+"""Fig 4 (revised): mean test-set metrics of the nine checkpoints, with the
+value printed above each bar (Reviewer #1, Concern #3).
 
 Values are the three-seed means from Table 2 of the manuscript.
-Usage: python scripts/make_fig4_metrics.py [OUTPUT_DIR]
+Usage: python make_fig4_metrics.py OUTPUT_DIR
 """
 import sys
 from pathlib import Path
@@ -13,7 +13,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 from decimal import Decimal, ROUND_HALF_UP
 
-OUT = Path(sys.argv[1] if len(sys.argv) > 1 else "outputs/figures")
+OUT = Path(sys.argv[1] if len(sys.argv) > 1 else ".")
 OUT.mkdir(parents=True, exist_ok=True)
 
 # Table 2 (mean over seeds 42, 22, 202)

@@ -1,19 +1,20 @@
-"""The GPU experiments (Colab G4, about 3-3.5 GPU-hours).
+"""STEP 4 - The only GPU work for the revision (Colab G4, about 3-3.5 GPU-hours).
 
   G1  CafeBERT inference (seeds 42 and 22, checkpoints in Drive/CafeBERT_Results)
       -> article-level predictions -> PAIRED McNemar test and paired bootstrap of
-         macro-F1 against PhoBERT-base.            ~10 min
+         macro-F1 against PhoBERT-base (Reviewer #1, Concern 5).            ~10 min
   G2  PhoBERT-base, seed 42: head-only truncation (baseline, rerun on G4) versus
-      head+tail truncation (first + last tokens within the same 256 budget).                                              ~2 h
+      head+tail truncation (first + last tokens within the same 256 budget)
+      (Reviewer #2, Concern 3).                                              ~2 h
   G3  PhoBERT-base, seed 42: temporal hold-out - train/dev on 2019-2022 articles,
-      test separately on all 2023, 2024 and 2025 articles.
+      test separately on all 2023, 2024 and 2025 articles (Reviewer #2, Concern 1).
                                                                              ~45 min
 Every run is saved to Google Drive and skipped when re-launched (resumable).
-Requires the outputs of collect_predictions.py and index_corpus.py in revision_data/.
+Requires the outputs of step1_collect.py and step1b_index.py in revision_data/.
 
     from google.colab import drive; drive.mount('/content/drive')
-    !python gpu_experiments.py            # all stages
-    !python gpu_experiments.py G1         # one stage
+    !python step4_gpu.py            # all stages
+    !python step4_gpu.py G1         # one stage
 """
 import glob
 import json
