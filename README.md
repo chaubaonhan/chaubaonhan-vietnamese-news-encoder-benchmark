@@ -41,7 +41,7 @@
   author = {Chau, Bao Nhan and Tran, Phuoc},
   year   = {2026},
   note   = {Manuscript under review},
-  url    = {https://github.com/chaubaonhan/VN-News-Encoder-Benchmark}
+  url    = {https://github.com/chaubaonhan/chaubaonhan-vietnamese-news-encoder-benchmark}
 }
 ```
 
@@ -174,8 +174,8 @@ All tables and the confusion matrices of the 27 runs are in [`results/`](results
 ## 🛠️ Installation
 
 ```bash
-git clone https://github.com/chaubaonhan/VN-News-Encoder-Benchmark.git
-cd VN-News-Encoder-Benchmark
+git clone https://github.com/chaubaonhan/chaubaonhan-vietnamese-news-encoder-benchmark.git
+cd chaubaonhan-vietnamese-news-encoder-benchmark
 
 python -m venv .venv && source .venv/bin/activate    # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -253,7 +253,7 @@ The fine-tuned checkpoints, training logs and article-level test predictions of 
 ## 🗂️ Repository structure
 
 ```
-VN-News-Encoder-Benchmark/
+chaubaonhan-vietnamese-news-encoder-benchmark/
 ├── scripts/
 │   ├── finetune.py                    fine-tune and evaluate one model with one seed
 │   ├── make_readme_figure.py          the summary figure above

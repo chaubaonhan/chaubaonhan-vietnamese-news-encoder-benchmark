@@ -1,9 +1,9 @@
 cff-version: 1.2.0
-title: "VN-News-Encoder-Benchmark: transformer encoders for Vietnamese news classification"
+title: "Transformer encoders for Vietnamese news classification: benchmark code and results"
 message: "If you use this code, the models or the results, please cite the manuscript below."
 type: software
 license: MIT
-repository-code: "https://github.com/chaubaonhan/VN-News-Encoder-Benchmark"
+repository-code: "https://github.com/chaubaonhan/chaubaonhan-vietnamese-news-encoder-benchmark"
 keywords:
   - Vietnamese news classification
   - transformer encoders
@@ -32,4 +32,4 @@ preferred-citation:
   year: 2026
   status: submitted
   notes: "Manuscript under review"
-  url: "https://github.com/chaubaonhan/VN-News-Encoder-Benchmark"
+  url: "https://github.com/chaubaonhan/chaubaonhan-vietnamese-news-encoder-benchmark"
