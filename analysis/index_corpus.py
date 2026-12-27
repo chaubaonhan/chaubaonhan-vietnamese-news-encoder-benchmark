@@ -1,4 +1,4 @@
-"""STEP 1b - Link the three private datasets row by row (CPU, high-RAM runtime).
+"""Link the three private datasets row by row (CPU, high-RAM runtime).
 
   BaoNhan/Vietnamese_News_Cleaned_3_Sources_Split  label(int), content  train/dev/test
   BaoNhan/Vietnamese_News_PhoBERT_Segmented        same rows, word-segmented content
@@ -89,7 +89,7 @@ idx = pd.concat(parts, ignore_index=True)
 # -------------------------------------------------------- label offset vs predictions
 ref = next((pred_path(m, s) for m in MODEL_ORDER for s in SEEDS if pred_path(m, s).exists()), None)
 if ref is None:
-    stop("no prediction file found - run step1_collect.py first")
+    stop("no prediction file found - run collect_predictions.py first")
 true = np.load(ref)["true"].astype(int)
 test_lab = idx.loc[idx.split == "test", "label"].to_numpy()
 offset = next((k for k in (0, 1) if np.array_equal(test_lab - k, true)), None)

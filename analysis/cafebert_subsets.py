@@ -1,4 +1,4 @@
-"""STEP 7 - CafeBERT article-level analyses with the two retained seeds (42, 22). CPU, ~5 min.
+"""CafeBERT article-level analyses with the two retained seeds (42, 22). CPU, ~5 min.
 
 Inputs (already on Drive from earlier notebooks):
   PLOS_revision/*/step4/G1_cafebert_seed{42,22}_pred.npz      (NB3, G1)

@@ -1,4 +1,4 @@
-"""STEP 1 - Download the released predictions/metrics and assemble them.
+"""Download the released predictions/metrics and assemble them.
 
 Runs on CPU. Requires `huggingface_hub`, `datasets`, `pandas`, `numpy`.
 Output folder: revision_data/

@@ -1,4 +1,4 @@
-"""STEP 3 - Model-specific truncation audit on the test split (R1 C7, R2 C3).
+"""Model-specific truncation audit on the test split.
 
 Runs on CPU (a GPU is not needed). Uses the tokenizer saved with each released
 checkpoint (seed 42).

@@ -1,11 +1,11 @@
 """Analyses that can be done exactly from the authors' own released artefacts.
 
 Inputs
-  results/confusion_matrices.json - test-set confusion matrices (counts) of all 27
+  results/tables/confusion_matrices.json - test-set confusion matrices (counts) of all 27
               runs (Figs 6-8 of the paper); row sums equal the test-set class totals.
   TCC       - seed-specific TCC = train_duration + predict_duration
-              (results/tcc_per_run.csv); PhoBERT: Table 2 mean in every panel.
-Outputs (figures/generated): Fig5.pdf/.tif, per_class_f1.csv/.tex, cafe_vs_phobert.csv, report.txt
+              (results/tables/tcc_per_run.csv); PhoBERT: Table 2 mean in every panel.
+Outputs (outputs/figures): Fig5.pdf/.tif, per_class_f1.csv/.tex, cafe_vs_phobert.csv, report.txt
 """
 import json
 from pathlib import Path
@@ -16,8 +16,8 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parents[2]
-OUT = ROOT / "figures" / "generated"; OUT.mkdir(parents=True, exist_ok=True)
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / "outputs" / "figures"; OUT.mkdir(parents=True, exist_ok=True)
 SEEDS = [42, 22, 202]
 ORDER = ["WikiBERT", "PhoBERT", "mBERT", "DistilBERT", "XLM-R", "CafeBERT", "viBERT", "vELECTRA", "ViSoBERT"]
 NAMES = ["Education", "Entertainment", "Business", "Law", "Health", "World", "Sports",
@@ -60,7 +60,7 @@ rep = []
 def log(s=""):
     print(s); rep.append(str(s))
 
-cms = {tuple([k.split("|")[0], int(k.split("|")[1])]): np.array(v) for k, v in json.load(open(ROOT / "results" / "confusion_matrices.json")).items()}
+cms = {tuple([k.split("|")[0], int(k.split("|")[1])]): np.array(v) for k, v in json.load(open(ROOT / "results" / "tables" / "confusion_matrices.json")).items()}
 
 
 def scores(M):

@@ -1,9 +1,29 @@
-__pycache__/
-*.pyc
-runs/
-revision_data/
-revision_results/
-figures/generated/
+# Credentials
+.env
+.env.*
+
+# Data, checkpoints and run artifacts (never commit)
+/data/
+/runs/
+/outputs/
+/revision_data/
+/revision_results/
 *.npz
 *.pkl
+*.parquet
+*.safetensors
+*.pt
+*.pth
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Editors / OS / Jupyter
+.vscode/
+.idea/
+.DS_Store
 .ipynb_checkpoints/

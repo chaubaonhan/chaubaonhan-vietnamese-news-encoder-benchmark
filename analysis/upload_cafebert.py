@@ -1,4 +1,4 @@
-"""STEP 8 - Publish the fine-tuned CafeBERT checkpoints, results and article-level test
+"""Publish the fine-tuned CafeBERT checkpoints, results and article-level test
 predictions on Hugging Face, in the same layout as the other eight models
 (e.g. BaoNhan/PhoBERT_Vietnamese_News_Classification), and add the repository to the
 PLOS ONE collection.
