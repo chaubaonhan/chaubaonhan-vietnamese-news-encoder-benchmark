@@ -58,7 +58,6 @@ Per-run values: [`results/per_run_metrics_8models.csv`](results/per_run_metrics_
 ```
 src/finetune.py            fine-tuning + evaluation of one (model, seed) run
 analysis/                  revision analyses (statistics, truncation, duplicates, GPU sensitivity runs, teaser check)
-notebooks/NB1 ... NB5      self-contained Google Colab notebooks that run the analyses
 figures/                   figures and the scripts that draw them
 results/                   all numbers reported in the paper and in the response to reviewers
 ```
@@ -87,8 +86,20 @@ python figures/scripts/make_fig4_metrics.py figures/generated
 python figures/scripts/make_fig5_cost_and_tables.py   # Fig 5, per-category F1, unpaired bootstrap
 ```
 
-The revision analyses run end-to-end in Colab: open `notebooks/NB1`–`NB5` and choose *Run all*
-(NB1, NB2, NB5: CPU high-RAM; NB3, NB4: GPU).
+The revision analyses are run from `analysis/`:
+
+```bash
+cd analysis
+python step1_collect.py            # released predictions and metrics
+python step1b_index.py             # corpus index
+python step2_stats.py              # statistics
+python step3_truncation.py         # truncation audit
+python step3b_duplicates.py        # duplicates across partitions
+export STEP4_OUT=outputs/step4 CAFE_DIR=CafeBERT_Results   # output folder, CafeBERT checkpoints
+python step4_gpu.py G1 G2 SUMMARY  # GPU: paired CafeBERT test, head versus head+tail truncation
+python step4_gpu.py G3             # GPU: temporal hold-out
+python step5_tail_teaser.py        # related-article teasers
+```
 
 ## Citation
 
